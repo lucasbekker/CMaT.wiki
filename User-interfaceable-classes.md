@@ -19,7 +19,7 @@
 #### CPU_Dense
 
 * **(D) Values**:	Host vector of length Size[2] storing type double.
-* **(D) Size**:		Array containing [ n, m, n*m ]
+* **(D) Size**:		Array containing [ m, n, n*m ]
 * **(D) isVector**: Zero if it is not a Vector and One if it is a Vector.
 * **add**:			Links to CPU_methods.dadd().
 * **madd**:			Links to CPU_methods.dadd().
@@ -34,7 +34,7 @@
 #### CPU_Dense_f
 
 * **(D) Values**:	Host vector of length Size[2] storing type float.
-* **(D) Size**:		Array containing [ n, m, n*m ]
+* **(D) Size**:		Array containing [ m, n, n*m ]
 * **(D) isVector**: Zero if it is not a Vector and One if it is a Vector.
 * **add**:			Links to CPU_methods.fadd().
 * **madd**:			Links to CPU_methods.fadd().
@@ -49,7 +49,7 @@
 #### GPU_Dense
 
 * **(D) Values**:	Device vector of length Size[2] storing type double.
-* **(D) Size**:		Array containing [ n, m, n*m ]
+* **(D) Size**:		Array containing [ m, n, n*m ]
 * **(D) isVector**: Zero if it is not a Vector and One if it is a Vector.
 * **add**:			Links to GPU_methods.dadd().
 * **madd**:			Links to GPU_methods.dadd().
@@ -64,7 +64,7 @@
 #### GPU_Dense_f
 
 * **(D) Values**:	Device vector of length Size[2] storing type float.
-* **(D) Size**:		Array containing [ n, m, n*m ]
+* **(D) Size**:		Array containing [ m, n, n*m ]
 * **(D) isVector**: Zero if it is not a Vector and One if it is a Vector.
 * **add**:			Links to GPU_methods.fadd().
 * **madd**:			Links to GPU_methods.fadd().
@@ -79,8 +79,8 @@
 #### CPU_Sparse
 
 * **(D) Values**:	Host vector of length Size[2] storing type double.
-* **(D) Size**:		Array containing [ n, m, nnz ]
-* **(D) I**:		Host vector of length Size[1] + 1 storing pointer list type int.
+* **(D) Size**:		Array containing [ m, n, nnz ]
+* **(D) I**:		Host vector of length Size[0] + 1 storing pointer list type int.
 * **(D) J**:		Host vector of length Size[2] storing type int.
 * **add**:			Links to CPU_methods.dadd().
 * **madd**:			Links to CPU_methods.spdadd().
@@ -94,8 +94,8 @@
 #### CPU_Sparse_f
 
 * **(D) Values**:	Host vector of length Size[2] storing type float.
-* **(D) Size**:		Array containing [ n, m, nnz ]
-* **(D) I**:		Host vector of length Size[1] + 1 storing pointer list type int.
+* **(D) Size**:		Array containing [ m, n, nnz ]
+* **(D) I**:		Host vector of length Size[0] + 1 storing pointer list type int.
 * **(D) J**:		Host vector of length Size[2] storing type int.
 * **add**:			Links to CPU_methods.fadd().
 * **madd**:			Links to CPU_methods.spfadd().
@@ -109,8 +109,8 @@
 #### GPU_Sparse
 
 * **(D) Values**:	Device vector of length Size[2] storing type double.
-* **(D) Size**:		Array containing [ n, m, nnz ]
-* **(D) I**:		Device vector of length Size[1] + 1 storing pointer list type int.
+* **(D) Size**:		Array containing [ m, n, nnz ]
+* **(D) I**:		Device vector of length Size[0] + 1 storing pointer list type int.
 * **(D) J**:		Device vector of length Size[2] storing type int.
 * **add**:			Links to GPU_methods.dadd().
 * **madd**:			Links to GPU_methods.spdadd().
@@ -124,8 +124,8 @@
 #### GPU_Sparse_f
 
 * **(D) Values**:	Device vector of length Size[2] storing type float.
-* **(D) Size**:		Array containing [ n, m, nnz ]
-* **(D) I**:		Device vector of length Size[1] + 1 storing pointer list type int.
+* **(D) Size**:		Array containing [ m, n, nnz ]
+* **(D) I**:		Device vector of length Size[0] + 1 storing pointer list type int.
 * **(D) J**:		Device vector of length Size[2] storing type int.
 * **add**:			Links to GPU_methods.fadd().
 * **madd**:			Links to GPU_methods.spdadd().
