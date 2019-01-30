@@ -80,7 +80,8 @@
 
 * **(D) Values**:	Host vector of length Size[2] storing type double.
 * **(D) Size**:		Array containing [ m, n, nnz ]
-* **(D) I**:		Host vector of length Size[0] + 1 storing pointer list type int.
+* **(D) Ib**:		Host vector of length Size[0] storing pointer list type int.
+* **(D) Ie**:		Host vector of length Size[0] storing pointer list type int.
 * **(D) J**:		Host vector of length Size[2] storing type int.
 * **add**:			Links to CPU_methods.dadd().
 * **madd**:			Links to CPU_methods.spdadd().
@@ -95,8 +96,8 @@
 
 * **(D) Values**:	Host vector of length Size[2] storing type float.
 * **(D) Size**:		Array containing [ m, n, nnz ]
-* **(D) I**:		Host vector of length Size[0] + 1 storing pointer list type int.
-* **(D) J**:		Host vector of length Size[2] storing type int.
+* **(D) Ib**:		Host vector of length Size[0] storing pointer list type int.
+* **(D) Ie**:		Host vector of length Size[0] storing pointer list type int.
 * **add**:			Links to CPU_methods.fadd().
 * **madd**:			Links to CPU_methods.spfadd().
 * **trans**:		Transposes the Matrix.
