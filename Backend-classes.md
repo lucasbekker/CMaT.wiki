@@ -19,6 +19,7 @@
 
 #### GPU_Methods
 
+* **(D)handles**: Handles to CUDA libraries.
 * **dfgemv**:	Dense float matrix vector product. (cuBLAS)
 * **ddgemv**:	Dense double matrix vector product. (cuBLAS)
 * **dfgemm**:	Dense float matrix matrix product. (cuBLAS)
