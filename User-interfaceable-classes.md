@@ -48,6 +48,7 @@
 
 #### GPU_Dense
 
+* **(D) handles**: Handles to CUDA libraries.
 * **(D) Values**:	Device vector of length Size[2] storing type double.
 * **(D) Size**:		Array containing [ m, n, n*m ]
 * **(D) isVector**: Zero if it is not a Vector and One if it is a Vector.
@@ -63,6 +64,7 @@
 
 #### GPU_Dense_f
 
+* **(D) handles**: Handles to CUDA libraries.
 * **(D) Values**:	Device vector of length Size[2] storing type float.
 * **(D) Size**:		Array containing [ m, n, n*m ]
 * **(D) isVector**: Zero if it is not a Vector and One if it is a Vector.
@@ -109,6 +111,8 @@
 
 #### GPU_Sparse
 
+* **(D) handles**: Handles to CUDA libraries.
+* **(D) descr**: Matrix description required for cuSPARSE.
 * **(D) Values**:	Device vector of length Size[2] storing type double.
 * **(D) Size**:		Array containing [ m, n, nnz ]
 * **(D) I**:		Device vector of length Size[0] + 1 storing pointer list type int.
@@ -124,6 +128,8 @@
 
 #### GPU_Sparse_f
 
+* **(D) handles**: Handles to CUDA libraries.
+* **(D) descr**: Matrix description required for cuSPARSE.
 * **(D) Values**:	Device vector of length Size[2] storing type float.
 * **(D) Size**:		Array containing [ m, n, nnz ]
 * **(D) I**:		Device vector of length Size[0] + 1 storing pointer list type int.
